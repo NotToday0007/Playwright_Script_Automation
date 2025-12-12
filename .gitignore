@@ -1,0 +1,15 @@
+# Ignore node modules
+node_modules/
+
+# Ignore test output
+test-results/
+
+# Ignore screenshots
+*.png
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
