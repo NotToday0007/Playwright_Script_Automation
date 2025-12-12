@@ -120,11 +120,10 @@ app.get('/', (req, res) => {
 app.get('/run', (req, res) => {
   console.log("⚡ Test run triggered");
 
-  const testProcess = spawn('npx', ['playwright', 'test', '--config=playwright.config.js'], {
-    cwd: path.join(__dirname),
+ const testProcess = spawn('npx', ['playwright', 'test', '--config=playwright.config.js'], {
+    cwd: path.join(__dirname, '..'), // move up from runner/ to root
     shell: true
-  });
-
+});
   res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
   res.write('<pre style="white-space: pre-wrap; font-family: monospace;">');
 
